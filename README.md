@@ -1,3 +1,5 @@
+By https://www.tradermaths.com/
+
 # cv-skills
 
 A Claude skill, `banking-quant-cv`, that writes and reviews CVs (resumes) for investment banking, sales and trading, asset management, private equity, and quant research, trading and developer jobs.
