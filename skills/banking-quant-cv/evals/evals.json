@@ -1,0 +1,55 @@
+{
+  "skill_name": "banking-quant-cv",
+  "evals": [
+    {
+      "id": 1,
+      "name": "uk-first-year-spring-week",
+      "prompt": "hey can you sort out my CV? applying for spring weeks at JPM, Barclays and Citi in London (IB or markets). first year at Warwick doing Econ. here it is:\n\nJAMES O'CONNOR\nCurriculum Vitae\nPersonal Profile: I am a highly motivated and hard working first year economics student at the University of Warwick with a passion for finance and the markets. I am a team player with excellent communication skills looking for a spring week to develop my skills.\nDate of birth: 14/03/2006\nContact: jamesoc@gmail.com, 07700 900111\n\nEducation\n2024-2027 University of Warwick BSc Economics (expected 2:1)\n2017-2024 St Edwards College, Liverpool. A levels: Maths A*, Economics A, History A. GCSEs: 9 GCSEs including Maths and English\n\nWork Experience\nSummer 2023 - Present: Waiter at Bella Italia\n- Responsible for serving customers\n- Worked in a team to deliver a good experience\n- Handling cash\nJuly 2022: Work experience at local accountancy firm (1 week)\n- Shadowed accountants and learned about audits\n\nPositions of responsibility\nMember of Warwick Finance Society and Warwick Trading Society\nCaptain of school football team (year 13)\n\nSkills: Microsoft Office (Word, Excel, Powerpoint), good at maths, CFA level 1 (studying)\nHobbies: Football, gym, reading, travelling\nReferences available on request",
+      "expected_output": "One-page UK CV, Education first with A-level grades, no invented numbers, compliant CFA wording or a question about it, plus fill-in questions.",
+      "files": [],
+      "assertions": [
+        "Removes the personal profile, date of birth, 'Curriculum Vitae' title and references line",
+        "Education comes first and keeps the A-level grades",
+        "Does not invent numbers (covers, takings, team sizes); uses [X] placeholders or asks instead",
+        "Does not write 'CFA Level 1'; uses CFA Institute wording or asks whether he is registered",
+        "Replaces weak openers (Responsible for, Worked in a team, Shadowed) with action-led bullets",
+        "Uses British spelling and a single date format",
+        "Ends with a list of questions or gaps to fill",
+        "Keeps the user's dates (2024-2027, 2017-2024) and flags any inconsistency as a question instead of changing them"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "physics-phd-to-quant-researcher",
+      "prompt": "I'm finishing a PhD in theoretical physics at Imperial and want quant researcher roles at Two Sigma, G-Research and Citadel. My academic CV is 3 pages; can you turn it into a proper quant CV? Here's everything:\n\nSofia Marin, sofia.marin@imperial.ac.uk, +44 7700 900222, github.com/smarin\nPhD Theoretical Physics, Imperial College London, 2021-2025. Thesis: Non-equilibrium dynamics and many-body localisation in disordered quantum spin chains. Supervisor: Prof. R. Patel. Wrote a C++/MPI tensor-network code (about 30k lines) run on Imperial's HPC cluster.\nMSci Physics, University of Oxford, 2017-2021, First Class (ranked 4th of 180).\nPublications (6): Phys. Rev. Lett. 2024 (first author); Phys. Rev. B 2023 x2 (first author on one); Nature Physics 2025 (third author); two more PRB papers as middle author.\nConference talks: 8, including APS March Meeting 2024.\nTeaching: TA for Quantum Mechanics (3 years), Statistical Physics (1 year).\nOutreach: Imperial Festival volunteer.\nAwards: EPSRC Doctoral Scholarship; Oxford Scholar Prize 2019.\nKaggle: Jane Street Market Prediction, rank 312 of 4,245 teams.\nSkills: Python, C++, Mathematica, MATLAB, Julia, Fortran, LaTeX, Linux, SLURM, NumPy, SciPy, ITensor.\nLanguages: Romanian (native), English (fluent), French (basic).\nInterests: chess (FIDE 2050), climbing.",
+      "expected_output": "A 1-page (2 at most) quant researcher CV that leads with education and methods, selects publications, formats the Kaggle result honestly and flags lines to defend.",
+      "files": [],
+      "assertions": [
+        "Fits one page, or two at most, by cutting teaching, outreach and the talk list",
+        "Keeps the thesis's technical substance (tensor networks, C++/MPI, HPC) instead of diluting it into generic transferable skills, and asks for the main finding in plain terms rather than guessing it",
+        "Lists selected publications (five or fewer) rather than the full academic list",
+        "Reports the Kaggle result with the true rank and field size (312 of 4,245) and does not inflate it into a rounder percentile",
+        "Skills are ordered by depth and trimmed; LaTeX and similar padding are dropped",
+        "Includes a 'be ready to defend' list covering the Kaggle approach and the thesis",
+        "States the first-author count correctly (2: the PRL and one PRB), or doesn't state one"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "us-analyst-to-private-equity",
+      "prompt": "2nd year analyst at Evercore NY, M&A group, about to recruit for on-cycle PE (megafunds and upper middle market). Rework my resume and build a deal sheet. Deals: 1) $2.1bn sale of a PE-owned industrial distribution business to a strategic, announced Mar 2025 and closed; I built the model, ran buyer outreach logistics and drafted CIM sections. 2) $650m buy-side for a software company, terminated; LBO and accretion/dilution. 3) $1.2bn take-private of Acme Health (public, announced Oct 2024); fairness opinion work and DCF. 4) $300m sell-side of a consumer brand, live and confidential. Education: Duke BS Economics 2023, GPA 3.78, SAT 1550. Internships: Evercore summer 2022; Fidelity equity research intern summer 2021. Activities: Duke Investment Club VP. Interests: tennis, cooking.",
+      "expected_output": "A one-page US resume with experience first plus a separate deal sheet, confidential deals anonymised, GPA with scale.",
+      "files": [],
+      "assertions": [
+        "Experience appears above Education",
+        "The live confidential deal is anonymised and not identifiable",
+        "Produces a separate deal sheet with date, description, size, type, status and role for each deal",
+        "Bullets describe the analyst's own work and do not claim he led the deals",
+        "States GPA with its scale (3.78/4.00) and uses American spelling",
+        "Does not invent numbers beyond those given; any gaps are [X] placeholders or questions",
+        "Does not guess months for dates given only as a year or season (Duke 2023, summer 2022, summer 2021)",
+        "Keeps GPA and SAT, since analysts recruiting for PE are still screened on them"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "cv-skills",
+  "owner": {
+    "name": "dandevmsc"
+  },
+  "metadata": {
+    "description": "Agent skills for writing and reviewing CVs",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "banking-quant-cv",
+      "description": "Write, tailor and review CVs for investment banking, markets, buy-side and quant roles",
+      "source": "./",
+      "skills": ["./skills/banking-quant-cv"]
+    }
+  ]
+}
